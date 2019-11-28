@@ -15,11 +15,6 @@ A tela inicial do sistema apresenta as 4 funções:
 
 Ao clicar no botão aluno na tela inicial o usuário pode:
 
-a)Listar os alunos cadastrados
-b)Cadastrar um novo aluno
-c)Editar um aluno existente
-d)Excluir um aluno existente
-
 ### a)Listar alunos
 Na tela inicial do sistema ao clicar no botão aluno o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todos os alunos cadastrados no sistema.
 
@@ -46,15 +41,6 @@ Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operaçã
 ## 2 – Empresa
 
 Ao clicar no botão empresa na tela inicial o usuário pode:
-
-a)Listar as empresas cadastradas
-
-b)Cadastrar uma nova empresa
-
-c)Editar uma empresa existente
-
-d)Excluir uma empresa existente
-
 
 ### a)	Listar empresas
 Na tela inicial do sistema ao clicar no botão empresa o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todas as empresas cadastradas no sistema.
