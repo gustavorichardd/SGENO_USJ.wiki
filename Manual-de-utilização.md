@@ -9,6 +9,7 @@ A tela inicial do sistema apresenta as 4 funções:
 4.	Contrato
 5.	Relatórios
 
+![SGENO - tela inicial](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/tela-inicial.PNG)
 
 ## 1 – Aluno
 
