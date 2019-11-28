@@ -63,3 +63,32 @@ Após a edição dos dados desejados o usuário confirma a operação clicando n
 Na tela empresa o usuário precisa selecionar dentre as empresas listadas na tabela a que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
 
+
+
+## 3 – Vagas
+
+Ao clicar no botão vagas na tela inicial o usuário pode:
+
+### a)Listar vagas
+Na tela inicial do sistema ao clicar no botão vagas o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todas as vagas cadastradas no sistema.
+
+### b)	Cadastrar uma nova vaga
+Na tela empresa ao clicar no botão cadastrar novo, o usuário é direcionado para a tela de cadastro de vaga.
+Nela o usuário preencherá os dados da vaga e deve selecionar uma empresa já cadastrada.
+
+Caso a empresa não tenha sido cadastrada, o usuário deve retornar a tela inicial clicar no botão empresa. Procurar a opção cadastrar empresa. E após realizar o cadastro da empresa retornar até ao cadastro de vaga.
+
+Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+
+### c)	Editar uma vaga existente
+Na tela vaga o usuário precisa selecionar dentre as vagas listadas na tabela a que deseja editar os dados 
+Em seguida o usuário deve clicar sobre o botão editar. Uma nova tela irá surgir com o cadastro completo da vaga selecionada.
+
+Nessa tela o usuário pode alterar qualquer um dos dados da vaga.
+
+Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar e confirmar a operação.
+
+### d)	Excluir uma vaga existente
+Na tela vaga o usuário precisa selecionar dentre as vagas listadas na tabela a que deseja excluir.
+Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
+
