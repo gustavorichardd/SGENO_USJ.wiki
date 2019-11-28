@@ -121,3 +121,6 @@ Após a edição dos dados desejados o usuário confirma a operação clicando n
 Na tela contrato o usuário precisa selecionar dentre os contratos listados na tabela o que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
 
+## 5 – Relatórios
+
+..........
