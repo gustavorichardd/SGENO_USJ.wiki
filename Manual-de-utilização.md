@@ -9,6 +9,7 @@ A tela inicial do sistema apresenta as 4 funções:
 4.	Contrato
 5.	Relatórios
 
+
 ## 1 – Aluno
 
 Ao clicar no botão aluno na tela inicial o usuário pode:
