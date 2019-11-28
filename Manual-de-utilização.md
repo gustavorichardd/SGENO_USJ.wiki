@@ -43,12 +43,14 @@ Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operaçã
 
 
 
-2 – Empresa
+## 2 – Empresa
+
 Ao clicar no botão empresa na tela inicial o usuário pode:
-a)	Listar as empresas cadastradas
-b)	Cadastrar uma nova empresa
-c)	Editar uma empresa existente
-d)	Excluir uma empresa existente
+
+a)Listar as empresas cadastradas
+b)Cadastrar uma nova empresa
+c)Editar uma empresa existente
+d)Excluir uma empresa existente
 
 ### a)	Listar empresas
 Na tela inicial do sistema ao clicar no botão empresa o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todas as empresas cadastradas no sistema.
