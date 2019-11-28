@@ -92,3 +92,32 @@ Após a edição dos dados desejados o usuário confirma a operação clicando n
 Na tela vaga o usuário precisa selecionar dentre as vagas listadas na tabela a que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
 
+
+
+## 4 – Contratos
+
+Ao clicar no botão contratos na tela inicial o usuário pode:
+
+### a)	Listar contratos
+Na tela inicial do sistema ao clicar no botão contratos o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todos os contratos cadastradas no sistema.
+
+## b)	Cadastrar um novo contrato
+Na tela contrato ao clicar no botão cadastrar novo, o usuário é direcionado para a tela de cadastro de contrato.
+Nela o usuário preencherá os dados do contratoe deve selecionar uma empresa  e um aluno já cadastrados.
+
+Caso a empresa ou o aluno não tenham sido cadastrados, o usuário deve retornar a tela inicial clicar no botão empresa ou aluno (dependendo de quem não foi cadastrado). Procurar a opção cadastrar (empresa ou aluno). E após realizar o cadastro retornar até ao cadastro de empresa.
+
+Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+
+### c)	Editar um contrato existente
+Na tela contrato o usuário precisa selecionar dentre os contratos listadas na tabela o que deseja editar os dados 
+Em seguida o usuário deve clicar sobre o botão editar. Uma nova tela irá surgir com o cadastro completo do contrato selecionada.
+
+Nessa tela o usuário pode alterar qualquer um dos dados do contrato.
+
+Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar e confirmar a operação.
+
+### d)	Excluir um contrato existente
+Na tela contrato o usuário precisa selecionar dentre os contratos listados na tabela o que deseja excluir.
+Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
+
