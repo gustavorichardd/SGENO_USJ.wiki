@@ -18,9 +18,11 @@ Ao clicar no botão aluno na tela inicial o usuário pode:
 ### a)Listar alunos
 Na tela inicial do sistema ao clicar no botão aluno o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todos os alunos cadastrados no sistema.
 
+
 ### b)Cadastrar um novo aluno
 Na tela alunos ao clicar no botão cadastrar novo o usuário é direcionado para a tela de cadastro de aluno.
 Nela o usuário preencherá os dados pessoas, de estudante e contato do aluno. Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+![Tela - Criar aluno](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/aluno-create.PNG)
 
 ### c)Editar um aluno existente
 Na tela alunos o usuário precisa selecionar dentre os alunos listados na tabela o que deseja editar os dados.
