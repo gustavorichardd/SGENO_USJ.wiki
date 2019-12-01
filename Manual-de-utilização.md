@@ -31,7 +31,7 @@ Nessa tela o usuário pode alterar qualquer um dos dados do aluno.
 
 Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar  e confirmar a operação.
 
-d)Excluir um aluno existente
+### d)Excluir um aluno existente
 Na tela alunos o usuário precisa selecionar dentre os alunos listados na tabela o que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
 
