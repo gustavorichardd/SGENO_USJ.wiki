@@ -17,6 +17,7 @@ Ao clicar no botão aluno na tela inicial o usuário pode:
 
 ### a)Listar alunos
 Na tela inicial do sistema ao clicar no botão aluno o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todos os alunos cadastrados no sistema.
+![Tela - Listar alunos](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/aluno-lista.PNG)
 
 
 ### b)Cadastrar um novo aluno
@@ -46,12 +47,14 @@ Ao clicar no botão empresa na tela inicial o usuário pode:
 
 ### a)	Listar empresas
 Na tela inicial do sistema ao clicar no botão empresa o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todas as empresas cadastradas no sistema.
+![Tela - Listar empresa](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/empresa-lista.PNG)
 
 ### b)	Cadastrar uma nova empresa
 Na tela empresa ao clicar no botão cadastrar novo, o usuário é direcionado para a tela de cadastro de empresa.
 Nela o usuário preencherá os dados da organização
 
 Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+![Tela - Listar empresas](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/empresa-create.PNG)
 
 ### c)	Editar uma empresa existente
 Na tela empresa o usuário precisa selecionar dentre as empresas listadas na tabela a que deseja editar os dados 
@@ -60,6 +63,7 @@ Em seguida o usuário deve clicar sobre o botão editar. Uma nova tela irá surg
 Nessa tela o usuário pode alterar qualquer um dos dados da empresa.
 
 Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar e confirmar a operação.
+![Tela - Editar empresa](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/empresa-edit.PNG)
 
 ### d)	Excluir uma empresa existente
 Na tela empresa o usuário precisa selecionar dentre as empresas listadas na tabela a que deseja excluir.
@@ -73,6 +77,7 @@ Ao clicar no botão vagas na tela inicial o usuário pode:
 
 ### a)Listar vagas
 Na tela inicial do sistema ao clicar no botão vagas o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todas as vagas cadastradas no sistema.
+![Tela - Listar vaga](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/vagas-list.PNG)
 
 ### b)	Cadastrar uma nova vaga
 Na tela empresa ao clicar no botão cadastrar novo, o usuário é direcionado para a tela de cadastro de vaga.
@@ -81,6 +86,7 @@ Nela o usuário preencherá os dados da vaga e deve selecionar uma empresa já c
 Caso a empresa não tenha sido cadastrada, o usuário deve retornar a tela inicial clicar no botão empresa. Procurar a opção cadastrar empresa. E após realizar o cadastro da empresa retornar até ao cadastro de vaga.
 
 Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+![Tela - Cadastrar vaga](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/vaga-create.PNG)
 
 ### c)	Editar uma vaga existente
 Na tela vaga o usuário precisa selecionar dentre as vagas listadas na tabela a que deseja editar os dados 
@@ -102,6 +108,7 @@ Ao clicar no botão contratos na tela inicial o usuário pode:
 
 ### a)	Listar contratos
 Na tela inicial do sistema ao clicar no botão contratos o usuário é direcionado para uma tela onde irá se deparar com uma lista gerada automaticamente de todos os contratos cadastradas no sistema.
+![Tela - Listar contrato](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/contrato-list.PNG)
 
 ## b)	Cadastrar um novo contrato
 Na tela contrato ao clicar no botão cadastrar novo, o usuário é direcionado para a tela de cadastro de contrato.
@@ -110,6 +117,7 @@ Nela o usuário preencherá os dados do contratoe deve selecionar uma empresa  e
 Caso a empresa ou o aluno não tenham sido cadastrados, o usuário deve retornar a tela inicial clicar no botão empresa ou aluno (dependendo de quem não foi cadastrado). Procurar a opção cadastrar (empresa ou aluno). E após realizar o cadastro retornar até ao cadastro de empresa.
 
 Em seguida ele o usuário confirma o cadastro pressionando o botão salvar e confirmar a operação
+![Tela - Criar contrato](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/contrato-create.PNG)
 
 ### c)	Editar um contrato existente
 Na tela contrato o usuário precisa selecionar dentre os contratos listadas na tabela o que deseja editar os dados 
