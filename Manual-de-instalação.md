@@ -1,5 +1,5 @@
 <body>
-<h1>Manual de instalação do SGENO.</h1>
+<h1>Instalação do SGENO.</h1>
 <ol>
    <li>Instalar o MYSQL:
 
