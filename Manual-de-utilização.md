@@ -34,6 +34,9 @@ Nessa tela o usuário pode alterar qualquer um dos dados do aluno.
 
 Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar  e confirmar a operação.
 
+![](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/aluno-edit.jpeg)
+
+
 ### d)Excluir um aluno existente
 Na tela alunos o usuário precisa selecionar dentre os alunos listados na tabela o que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
@@ -96,6 +99,8 @@ Nessa tela o usuário pode alterar qualquer um dos dados da vaga.
 
 Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar e confirmar a operação.
 
+![](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/vaga-edit.jpeg)
+
 ### d)	Excluir uma vaga existente
 Na tela vaga o usuário precisa selecionar dentre as vagas listadas na tabela a que deseja excluir.
 Em seguida o usuário deve clicar sobre o botão excluir e confirmar a operação
@@ -126,6 +131,8 @@ Em seguida o usuário deve clicar sobre o botão editar. Uma nova tela irá surg
 Nessa tela o usuário pode alterar qualquer um dos dados do contrato.
 
 Após a edição dos dados desejados o usuário confirma a operação clicando no botão salvar e confirmar a operação.
+
+![](https://github.com/gustavorichardd/SGENO_USJ/blob/master/telas/contrato-edit.jpeg)
 
 ### d)	Excluir um contrato existente
 Na tela contrato o usuário precisa selecionar dentre os contratos listados na tabela o que deseja excluir.
